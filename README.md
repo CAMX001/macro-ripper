@@ -1,6 +1,6 @@
 # Macro Ripper 0.1.0 (PREVIEW)
 
-OOPS! I forgot my password to my VBA project!  This is for you.
+"OOPS! I forgot my password to my VBA project!"  If that sounds familiar, this is for you.
 
 Macro Ripper is a Read-only VBA source recovery for `.xlsm` workbooks you own or are authorized to inspect.
 
