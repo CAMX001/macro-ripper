@@ -8,4 +8,4 @@
 - [ ] Test invalid paths, duplicates, oversized inputs, interrupted writes.
 - [ ] Review privacy and remove all real workbooks, extracted macros and secrets.
 - [ ] Set a private vulnerability-reporting contact in SECURITY.md.
-- [ ] Publish only after code review and release approval.
+- [ ] Finalize release only after code review.
