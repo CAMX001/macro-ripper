@@ -1,7 +1,7 @@
 # Pre-publication checklist
 
 - [ ] Verify copyright and legal scope for password-protected project recovery.
-- [x ] Choose and add a project LICENSE (not yet selected).
+- [x] Choose and add a project LICENSE (not yet selected).
 - [ ] Review all third-party dependency licenses and security advisories.
 - [ ] Test with protected, unprotected, malformed and macro-free `.xlsm` files.
 - [ ] Verify extracted source completeness and no source modification.
