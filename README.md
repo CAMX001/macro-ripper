@@ -10,28 +10,41 @@ Read-only VBA source recovery for `.xlsm` workbooks you own or are authorized to
 
 ## Install
 
-Python 3.10+ recommended. On Windows PowerShell:
+### Option 1: Windows executable (Recommended)
+
+**No installation or Python knowledge required.**
+
+1. Open the [Macro Ripper Releases](https://github.com/CAMX001/macro-ripper/releases/tag/v0.1.0) page.
+2. Under **Assets**, download `Macro-Ripper-Windows.exe`.
+3. Double-click the downloaded executable.
+4. Select a local `.xlsm` workbook.
+5. Review the authorization warning and confirm you have permission to inspect the workbook.
+
+**That's it!**
+
+The executable is packaged as a standalone Windows application using PyInstaller.
+
+Users do not need to install:
+- Python
+- PyInstaller
+- PowerShell
+- Additional Python packages
+- Microsoft Excel
+
+Only `Macro-Ripper-Windows.exe` is required to run the application on a compatible Windows computer.
+
+**Windows security notice:** Because this preview executable is not digitally signed, Windows SmartScreen or antivirus software may display a warning. Only run executables downloaded from sources you trust. Do not bypass security warnings without verifying the file's origin.
+
+### Option 2: Run from Python source
+
+For developers or users who prefer running the source code directly:
+
+**Requirements:**
+- Python 3.10+
+- Windows
+
+Open Windows PowerShell in the project directory:
 
 ```powershell
 py -m pip install -r requirements.txt
 py macro_ripper.py
-```
-
-Choose a local `.xlsm`. Confirm authorized use. The tool writes a new `WORKBOOK - VBA SOURCE` directory beside the selected file with one `.txt` per recovered module and `manifest.json`. Existing output directories are never overwritten.
-
-## Security and limitations
-
-- Does not use Excel COM, change Trust Center settings, patch `DPB`, or execute macros.
-- Parses untrusted document data. Use an isolated environment for unknown workbooks.
-- Input limit: 50 MiB; per-module text limit: 5 MiB; 500 modules maximum. These are preliminary limits, not a guarantee against resource exhaustion.
-- Extracted VBA can contain secrets, credentials, proprietary code, or malicious instructions. Do not upload recovered content without permission.
-- Some workbook features, UserForm designer resources, references and binary components are not recovered.
-- This preview is not security-audited or production-certified.
-
-## Release status
-
-**Preview only, not a production release.** Validate on disposable workbooks and review Microsoft licensing and applicable anti-circumvention rules before distributing password-protected recovery as a supported feature.
-
-## Dependencies
-
-Uses `oletools`, licensed separately under BSD-style terms; consult its license and notices. No dependency code is vendored here.
